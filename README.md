@@ -1,5 +1,5 @@
 # BlockaNet: Proxy list
-[![Downloads](https://img.shields.io/github/downloads/BlindZoneLLC/blockanet-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/blockanet-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/blockanet-apk??color=bluelabel=version)](https://BlindZoneApps/blockanet-apk/releases)
+[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/blockanet-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/blockanet-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/blockanet-apk??color=bluelabel=version)](https://BlindZoneApps/blockanet-apk/releases)
 
 Http, https, socks4, socks5 proxy browser.
 
